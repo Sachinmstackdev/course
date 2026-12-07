@@ -5,13 +5,6 @@ import { useEffect, useState } from 'react';
 const STORIES = [
   {
     quote:
-      'Unlocking the €500 DeutschFlow course for $200 USD gave me the exact daily speaking drills I needed—within weeks I was holding real German conversations without hesitating.',
-    author: 'Sachin Kumar',
-    role: 'Verified Student • Offer Unlocked',
-    image: '/media/student-sachin.jpg',
-  },
-  {
-    quote:
       'After two years of apps I still froze in Berlin seminars. Six weeks into DeutschFlow, I was presenting ideas and debating confidently in German.',
     author: 'Aastha Narang',
     role: 'MPP 2026 • India / Berlin',
