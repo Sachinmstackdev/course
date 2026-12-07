@@ -23,7 +23,7 @@ const VAULT_BONUSES = [
 
 export function HeroVault() {
   const { timeLeft, resetTimer, openModal } = useCourse();
-  const [revealedCount, setRevealedCount] = useState(1);
+  const [revealedCount, setRevealedCount] = useState(3);
   const [isVideoPlaying, setIsVideoPlaying] = useState(true);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
@@ -118,8 +118,22 @@ export function HeroVault() {
 
         <aside className="curiosity-card" aria-labelledby="curiosity-title">
           <div className="curiosity-card__header">
-            <span className="badge badge--amber">Curiosity Timer Active</span>
-            <span className="cohort-seats">7 seats left</span>
+            <span className="badge badge--amber">Offer Unlocked</span>
+            <span className="cohort-seats">Ends 2:00 AM</span>
+          </div>
+
+          <div className="student-unlocked-banner">
+            <img
+              src="/media/student-sachin.jpg"
+              alt="Sachin Kumar"
+              className="student-unlocked-banner__avatar"
+            />
+            <div>
+              <div className="student-unlocked-banner__name">Sachin Kumar</div>
+              <div className="student-unlocked-banner__status">
+                Verified Student • €500 → $200 USD + 3 Bonuses Unlocked
+              </div>
+            </div>
           </div>
 
           <h2 id="curiosity-title" className="curiosity-card__title">

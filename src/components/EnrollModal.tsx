@@ -5,7 +5,7 @@ import { useCourse } from './CourseProvider';
 
 export function EnrollModal() {
   const { isModalOpen, closeModal } = useCourse();
-  const [name, setName] = useState('');
+  const [name, setName] = useState('Sachin Kumar');
   const [email, setEmail] = useState('');
   const [level, setLevel] = useState('beginner');
   const [submitted, setSubmitted] = useState(false);
@@ -52,6 +52,20 @@ export function EnrollModal() {
         </button>
 
         <span className="badge badge--amber">Curiosity Vault Included</span>
+        <div className="student-unlocked-banner" style={{ marginTop: '0.75rem', marginBottom: '0.75rem' }}>
+          <img
+            src="/media/student-sachin.jpg"
+            alt="Sachin Kumar"
+            className="student-unlocked-banner__avatar"
+          />
+          <div>
+            <div className="student-unlocked-banner__name">Sachin Kumar</div>
+            <div className="student-unlocked-banner__status">
+              Offer Unlocked • €500 → $200 USD Only
+            </div>
+          </div>
+        </div>
+
         <h2 id="modal-title">Complete Your $200 USD Enrollment</h2>
         <p className="modal-sub">
           Lock in lifetime access + all 3 Mystery Speaking Bonuses before your timer expires.
